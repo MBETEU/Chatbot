@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🧠 Chatbot Chainlit + Gemini (analyse d’images et d’audio)
 
 ## 🎯 Objectif
@@ -22,3 +23,6 @@ source myenv/bin/activate
 cd mon_chatbot
 ### Étape 3 — Lancer le projet avec la commade
 chainlit run app_audioimag.py
+=======
+# Chatbot
+>>>>>>> aad400b8d04df1d2979415707a10a88ae473e4a3
